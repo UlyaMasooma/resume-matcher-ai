@@ -1,0 +1,60 @@
+{"created_at":"2026-07-09T18:55:21","job_id":1,"preferred_skills":["HTML","Java"],"required_skills":["React","Flask","Excel"],"title":"Web Developer"}
+{"created_at":"2026-11-28T05:48:55","job_id":2,"preferred_skills":["Java","Python"],"required_skills":["C++","Excel","JavaScript"],"title":"Python Developer"}
+{"created_at":"2026-10-31T06:19:16","job_id":3,"preferred_skills":["SQL","React"],"required_skills":["C++","HTML","JavaScript"],"title":"AI Engineer"}
+{"created_at":"2026-12-15T03:31:37","job_id":4,"preferred_skills":["Flask","Git"],"required_skills":["Django","Excel","Java"],"title":"Backend Developer"}
+{"created_at":"2026-11-24T03:36:18","job_id":5,"preferred_skills":["HTML","SQL"],"required_skills":["Git","Java","Python"],"title":"Web Developer"}
+{"created_at":"2026-12-19T23:20:46","job_id":6,"preferred_skills":["Data Analysis","HTML"],"required_skills":["JavaScript","Java","C++"],"title":"Python Developer"}
+{"created_at":"2026-09-24T08:06:59","job_id":7,"preferred_skills":["C++","Node.js"],"required_skills":["Data Analysis","Python","JavaScript"],"title":"Software Engineer"}
+{"created_at":"2026-07-31T16:38:58","job_id":8,"preferred_skills":["React","HTML"],"required_skills":["Python","Machine Learning","Django"],"title":"AI Engineer"}
+{"created_at":"2026-06-26T17:28:41","job_id":9,"preferred_skills":["Machine Learning","Node.js"],"required_skills":["Excel","JavaScript","CSS"],"title":"Data Analyst"}
+{"created_at":"2026-09-24T21:00:12","job_id":10,"preferred_skills":["HTML","Flask"],"required_skills":["Node.js","Excel","Git"],"title":"Backend Developer"}
+{"created_at":"2026-09-02T08:58:50","job_id":11,"preferred_skills":["Python","Java"],"required_skills":["Machine Learning","React","Data Analysis"],"title":"Backend Developer"}
+{"created_at":"2026-10-20T11:31:42","job_id":12,"preferred_skills":["Git","Flask"],"required_skills":["JavaScript","Machine Learning","HTML"],"title":"Machine Learning Engineer"}
+{"created_at":"2026-09-21T03:29:29","job_id":13,"preferred_skills":["Python","Machine Learning"],"required_skills":["C++","React","Excel"],"title":"AI Engineer"}
+{"created_at":"2026-09-03T09:59:16","job_id":14,"preferred_skills":["SQL","Flask"],"required_skills":["React","C++","Data Analysis"],"title":"AI Engineer"}
+{"created_at":"2026-06-25T16:33:50","job_id":15,"preferred_skills":["React","C++"],"required_skills":["CSS","JavaScript","Python"],"title":"Machine Learning Engineer"}
+{"created_at":"2026-09-30T19:19:59","job_id":16,"preferred_skills":["CSS","Python"],"required_skills":["Excel","C++","Git"],"title":"Web Developer"}
+{"created_at":"2026-08-07T03:05:51","job_id":17,"preferred_skills":["HTML","JavaScript"],"required_skills":["SQL","C++","Node.js"],"title":"Frontend Developer"}
+{"created_at":"2026-10-09T18:55:10","job_id":18,"preferred_skills":["Flask","Python"],"required_skills":["Django","HTML","CSS"],"title":"Machine Learning Engineer"}
+{"created_at":"2026-08-04T22:24:29","job_id":19,"preferred_skills":["SQL","JavaScript"],"required_skills":["Git","C++","Machine Learning"],"title":"Data Analyst"}
+{"created_at":"2026-11-03T14:19:40","job_id":20,"preferred_skills":["Excel","Machine Learning"],"required_skills":["Node.js","SQL","C++"],"title":"Python Developer"}
+{"created_at":"2026-11-29T11:17:23","job_id":21,"preferred_skills":["C++","JavaScript"],"required_skills":["Flask","SQL","Node.js"],"title":"Machine Learning Engineer"}
+{"created_at":"2026-06-27T08:55:25","job_id":22,"preferred_skills":["CSS","JavaScript"],"required_skills":["C++","Data Analysis","React"],"title":"Web Developer"}
+{"created_at":"2026-09-30T05:25:40","job_id":23,"preferred_skills":["C++","Machine Learning"],"required_skills":["Java","Python","HTML"],"title":"Python Developer"}
+{"created_at":"2026-08-25T04:03:08","job_id":24,"preferred_skills":["C++","CSS"],"required_skills":["Data Analysis","Python","SQL"],"title":"Data Analyst"}
+{"created_at":"2026-07-18T16:23:16","job_id":25,"preferred_skills":["Machine Learning","Python"],"required_skills":["Flask","JavaScript","C++"],"title":"Python Developer"}
+{"created_at":"2026-07-04T02:01:18","job_id":26,"preferred_skills":["Java","Django"],"required_skills":["Node.js","Flask","JavaScript"],"title":"AI Engineer"}
+{"created_at":"2026-08-24T08:29:17","job_id":27,"preferred_skills":["Data Analysis","C++"],"required_skills":["SQL","Flask","Django"],"title":"Frontend Developer"}
+{"created_at":"2026-10-24T01:23:57","job_id":28,"preferred_skills":["HTML","Node.js"],"required_skills":["CSS","SQL","JavaScript"],"title":"Web Developer"}
+{"created_at":"2026-08-02T08:21:38","job_id":29,"preferred_skills":["Django","C++"],"required_skills":["SQL","JavaScript","Flask"],"title":"AI Engineer"}
+{"created_at":"2026-07-14T17:29:11","job_id":30,"preferred_skills":["Data Analysis","SQL"],"required_skills":["Django","Node.js","JavaScript"],"title":"Backend Developer"}
+{"created_at":"2026-12-02T04:48:53","job_id":31,"preferred_skills":["Excel","C++"],"required_skills":["JavaScript","Flask","Python"],"title":"Software Engineer"}
+{"created_at":"2026-12-15T20:20:57","job_id":32,"preferred_skills":["HTML","Flask"],"required_skills":["C++","Node.js","Python"],"title":"AI Engineer"}
+{"created_at":"2026-12-18T21:16:53","job_id":33,"preferred_skills":["Git","Flask"],"required_skills":["C++","Node.js","HTML"],"title":"Frontend Developer"}
+{"created_at":"2026-08-26T08:15:08","job_id":34,"preferred_skills":["Excel","Java"],"required_skills":["Data Analysis","JavaScript","SQL"],"title":"Machine Learning Engineer"}
+{"created_at":"2026-09-14T17:26:46","job_id":35,"preferred_skills":["Java","Git"],"required_skills":["SQL","JavaScript","Django"],"title":"AI Engineer"}
+{"created_at":"2026-08-08T20:06:45","job_id":36,"preferred_skills":["Machine Learning","JavaScript"],"required_skills":["Python","CSS","HTML"],"title":"AI Engineer"}
+{"created_at":"2026-09-13T02:15:13","job_id":37,"preferred_skills":["Python","Excel"],"required_skills":["C++","Java","Flask"],"title":"Software Engineer"}
+{"created_at":"2026-08-27T04:51:21","job_id":38,"preferred_skills":["React","Node.js"],"required_skills":["Flask","Machine Learning","JavaScript"],"title":"Software Engineer"}
+{"created_at":"2026-07-21T14:02:03","job_id":39,"preferred_skills":["Django","C++"],"required_skills":["React","Machine Learning","Java"],"title":"Machine Learning Engineer"}
+{"created_at":"2026-08-20T21:19:42","job_id":40,"preferred_skills":["Python","SQL"],"required_skills":["Data Analysis","Java","C++"],"title":"Python Developer"}
+{"created_at":"2026-07-21T05:52:09","job_id":41,"preferred_skills":["Data Analysis","HTML"],"required_skills":["CSS","Java","Git"],"title":"Software Engineer"}
+{"created_at":"2026-11-03T19:13:46","job_id":42,"preferred_skills":["JavaScript","Machine Learning"],"required_skills":["Flask","Java","React"],"title":"Web Developer"}
+{"created_at":"2026-07-20T12:09:24","job_id":43,"preferred_skills":["HTML","C++"],"required_skills":["Python","Machine Learning","Django"],"title":"Software Engineer"}
+{"created_at":"2026-11-02T09:10:19","job_id":44,"preferred_skills":["Machine Learning","Excel"],"required_skills":["Python","Java","SQL"],"title":"Software Engineer"}
+{"created_at":"2026-08-16T17:59:14","job_id":45,"preferred_skills":["Node.js","CSS"],"required_skills":["React","Flask","Git"],"title":"Backend Developer"}
+{"created_at":"2026-07-19T19:46:51","job_id":46,"preferred_skills":["Node.js","C++"],"required_skills":["HTML","Java","Python"],"title":"Web Developer"}
+{"created_at":"2026-11-26T23:38:23","job_id":47,"preferred_skills":["React","JavaScript"],"required_skills":["Python","SQL","Excel"],"title":"Backend Developer"}
+{"created_at":"2026-06-24T23:56:13","job_id":48,"preferred_skills":["Data Analysis","HTML"],"required_skills":["Django","Excel","Node.js"],"title":"Frontend Developer"}
+{"created_at":"2026-11-30T20:14:56","job_id":49,"preferred_skills":["Machine Learning","Java"],"required_skills":["HTML","JavaScript","Django"],"title":"Web Developer"}
+{"created_at":"2026-12-10T18:25:52","job_id":50,"preferred_skills":["React","Node.js"],"required_skills":["Java","CSS","C++"],"title":"Web Developer"}
+{"created_at":"2026-07-25T21:36:32","job_id":51,"preferred_skills":["Git","Flask"],"required_skills":["Django","CSS","Java"],"title":"Software Engineer"}
+{"created_at":"2026-08-10T03:02:53","job_id":52,"preferred_skills":["JavaScript","Node.js"],"required_skills":["SQL","Machine Learning","Excel"],"title":"Python Developer"}
+{"created_at":"2026-07-19T08:19:11","job_id":53,"preferred_skills":["HTML","SQL"],"required_skills":["Data Analysis","Excel","CSS"],"title":"Python Developer"}
+{"created_at":"2026-11-23T22:23:33","job_id":54,"preferred_skills":["Java","Excel"],"required_skills":["C++","Flask","Django"],"title":"AI Engineer"}
+{"created_at":"2026-11-30T06:23:55","job_id":55,"preferred_skills":["Flask","HTML"],"required_skills":["React","Machine Learning","C++"],"title":"Python Developer"}
+{"created_at":"2026-10-09T05:02:31","job_id":56,"preferred_skills":["Data Analysis","Django"],"required_skills":["Machine Learning","Git","React"],"title":"Web Developer"}
+{"created_at":"2026-12-12T07:14:48","job_id":57,"preferred_skills":["SQL","Java"],"required_skills":["Excel","HTML","Data Analysis"],"title":"Software Engineer"}
+{"created_at":"2026-07-13T08:33:14","job_id":58,"preferred_skills":["Node.js","Django"],"required_skills":["Git","Flask","Python"],"title":"Data Analyst"}
+{"created_at":"2026-07-14T12:04:09","job_id":59,"preferred_skills":["HTML","CSS"],"required_skills":["C++","Data Analysis","JavaScript"],"title":"Machine Learning Engineer"}
+{"created_at":"2026-11-26T17:25:34","job_id":60,"preferred_skills":["Git","Node.js"],"required_skills":["Python","Machine Learning","Java"],"title":"Machine Learning Engineer"}
