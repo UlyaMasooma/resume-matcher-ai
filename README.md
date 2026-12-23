@@ -1,97 +1,141 @@
 # Resume Matcher AI
 
-A Python-based synthetic dataset generator for a Resume Matcher AI system.
+A Python-based Resume Matcher AI system designed to generate synthetic recruitment datasets and normalize candidate skills for accurate resume-to-job matching.
 
 ## Project Overview
 
-This project generates realistic synthetic data for resume matching,
-including candidates, job postings, and application outcomes.
+This project aims to build a modular Resume Matcher AI system. It currently includes synthetic dataset generation and a skill taxonomy with text normalization for consistent skill identification.
 
 ## Dataset Specifications
 
 | Dataset | Records |
-|---------|---------|
+|---|---:|
 | Candidates | 300 |
 | Jobs | 60 |
 | Outcomes | 1,200 |
 
 ## Features
 
-- Reproducible data generation using random seed 42.
+### Week 1 – Repository Setup & Dataset Generation
+
+- Reproducible synthetic data generation using random seed 42.
 - Mixed-case skills and skill aliases.
 - Fresh graduates and experienced candidates.
 - Six-month timestamp range.
 - JSONL output format.
 - Automated data validation and reproducibility tests.
 
+### Week 2 – Skill Taxonomy & Normalization
+
+- Centralized skill taxonomy in JSON format.
+- Canonical skill names and aliases.
+- Skill normalization from mixed-case text.
+- Skill extraction using `extract_skills()`.
+- Safe matching for technical skills such as C++, C#, .NET and Node.js.
+- Protection against false-positive skill matches.
+- Automated pytest coverage for normalization.
+
 ## Project Structure
 
-    resume-matcher-ai/
-    ├── src/
-    │   └── matcher/
-    │       ├── __init__.py
-    │       ├── data_gen.py
-    │       ├── taxonomy/
-    │       ├── ranking/
-    │       ├── safety/
-    │       └── api/
-    ├── tests/
-    │   └── test_data_gen.py
-    ├── data/
-    │   └── synthetic/
-    ├── requirements.txt
-    ├── .env.example
-    └── README.md
+```text
+resume-matcher-ai/
+├── data/
+│   ├── synthetic/
+│   └── taxonomy.json
+├── src/
+│   └── matcher/
+│       ├── __init__.py
+│       ├── data_gen.py
+│       ├── taxonomy/
+│       │   ├── __init__.py
+│       │   └── normalizer.py
+│       ├── ranking/
+│       ├── safety/
+│       └── api/
+├── tests/
+│   ├── test_data_gen.py
+│   └── test_normalizer.py
+├── requirements.txt
+├── .env.example
+└── README.md
+```
 
 ## Setup Instructions
 
-### Step 1: Clone the repository
+### 1. Clone the repository
 
-    git clone YOUR_GITHUB_REPOSITORY_URL
-    cd resume-matcher-ai
+```bash
+git clone https://github.com/UlyaMasooma/resume-matcher-ai.git
+cd resume-matcher-ai
+```
 
-### Step 2: Create and activate virtual environment
+### 2. Create a virtual environment
 
 Windows:
 
-    python -m venv .venv
-    .venv\Scripts\activate
+```bash
+python -m venv .venv
+.venv\Scripts\activate
+```
 
-Install dependencies:
+### 3. Install dependencies
 
-    pip install -r requirements.txt
+```bash
+pip install -r requirements.txt
+```
 
-### Step 3: Generate data and run tests
+## Running the Project
 
-Generate datasets:
+Generate synthetic datasets:
 
-    python -m src.matcher.data_gen
+```bash
+python -m src.matcher.data_gen
+```
 
-Run automated tests:
+## Running Tests
 
-    python -m unittest discover -s tests -v
+Run all tests:
+
+```bash
+python -m pytest tests/ -v
+```
+
+Run normalizer tests only:
+
+```bash
+python -m pytest tests/test_normalizer.py -v
+```
 
 ## Generated Files
 
-The following JSONL files are generated inside data/synthetic/:
+The synthetic dataset generator creates:
 
-- candidates.jsonl
-- jobs.jsonl
-- outcomes.jsonl
+- `candidates.jsonl`
+- `jobs.jsonl`
+- `outcomes.jsonl`
 
-## Reproducibility
-
-The generator uses a fixed random seed (42) to ensure
-byte-identical output across repeated runs.
+These files are stored inside `data/synthetic/`.
 
 ## Testing
 
-Automated tests verify dataset counts, unique IDs,
-valid references, timestamps, and reproducibility.
+Automated tests cover:
+
+- Dataset record counts.
+- Unique candidate and job IDs.
+- Valid references.
+- Timestamp validation.
+- Reproducibility.
+- Skill normalization.
+- Canonical skill matching.
+- Technical skill boundary handling.
+
+## Reproducibility
+
+The dataset generator uses a fixed random seed (42) to ensure consistent output across repeated runs.
 
 ## Security
 
-No passwords, API keys, or other secrets should be committed.
+No passwords, API keys, or other secrets should be committed to the repository.
 
 ## License
 
